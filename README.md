@@ -1,6 +1,6 @@
 ## Hi there, I'm Keint Warren Poliquit
 
-I'm a BSIT student passionate about **Software Development, Web Technologies, and Cybersecurity**. I enjoy building creative, functional, and user-centered applications while continuously exploring new technologies and improving my technical skills.
+I'm a BSIT graduate, passionate about **Software Development, Web Technologies, and Cybersecurity**. I enjoy building creative, functional, and user-centered applications while continuously exploring new technologies and improving my technical skills.
 
 ### About Me
 
