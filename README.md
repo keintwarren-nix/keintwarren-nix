@@ -1,11 +1,14 @@
-<!-- ===================== HEADER ===================== -->
+<!-- ===================== CONTRIBUTIONS THIS YEAR ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Keint%20Warren%20Poliquit&fontSize=44&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Developer%20%7C%20Web%20Technologies%20%7C%20Cybersecurity&descSize=16&descAlignY=60" width="100%" alt="header" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2Fkeintwarren-nix%3Fy%3D2026&query=%24.total.2026&label=CONTRIBUTIONS%20IN%202026&labelColor=0d1117&color=1F6FEB&style=for-the-badge&logo=github" alt="Contributions in 2026" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=BSIT+Graduate+%F0%9F%8E%93;Full-Stack+Developer+%F0%9F%92%BB;Cybersecurity+%26+Cryptography+Enthusiast+%F0%9F%94%90;Game+Development+Explorer+%F0%9F%8E%AE;Turning+ideas+into+practical+digital+solutions" alt="Typing SVG" />
-</a>
+</div>
+
+<!-- ===================== HERO ===================== -->
+<div align="center">
+
+<img src="hero.svg" alt="Keint Warren Poliquit - BSIT Graduate | Software Developer" width="100%" />
 
 <br/>
 
